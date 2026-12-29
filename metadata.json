@@ -1,0 +1,6 @@
+{
+  "name": "Minha Rotina+",
+  "description": "Sua vida organizada, todos os dias. Agenda pessoal completa com lembretes e alarmes de medicação, tarefas, hábitos, hidratação, finanças, anotações e assistente de organização.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
